@@ -1990,7 +1990,7 @@ function txPaintAll(c,W,H){
     if(b.bgColor&&b.bgColor!=='transparent'){
       c.fillStyle=b.bgColor;c.fillRect(x,y,w,h);
     }
-    const fs=b.fontSize*(W/1200)*2.5;
+    const fs=b.fontSize*(W/1200);
     c.font=(b.italic?'italic ':'')+( b.bold?'bold ':'')+Math.round(fs)+'px '+b.fontFamily;
     c.fillStyle=b.color;
     c.textAlign=b.align;
